@@ -1,0 +1,8 @@
+# Install the project package and its core dependencies first.
+pandas>=2.0
+# Extra dependencies for ABAFnet and AMAST.
+matplotlib>=3.6
+torchaudio>=2.1
+# Optional E-DAIC masking analysis.
+opensmile>=2.4
+soundfile>=0.12
