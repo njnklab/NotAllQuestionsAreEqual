@@ -1,12 +1,3 @@
-# Restrict version control to code and its documentation.
-*
-!*/
-!*.py
-!README.md
-!pyproject.toml
-!requirements.txt
-!.gitignore
-
 # Local environments, private inputs and generated files
 .venv/
 venv/
@@ -15,6 +6,8 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
+node_modules/
+.astro/
 build/
 dist/
 /data/
@@ -27,3 +20,4 @@ checkpoints/
 cache/
 pretrained/
 third_party/
+.DS_Store

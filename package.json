@@ -1,0 +1,16 @@
+{
+  "name": "not-all-questions-are-equal-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Project website for What speech reveals about depressive symptoms beyond the total score",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "author": "Xiao Xu and Xizhe Zhang",
+  "license": "ISC",
+  "dependencies": {
+    "astro": "^5.18.0"
+  }
+}

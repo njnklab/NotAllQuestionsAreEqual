@@ -4,6 +4,19 @@ Two people can report the same depression score while describing very different 
 
 This repository contains the speech analysis code for **Not All Questions Are Equal**. It compares direct prediction of questionnaire items with reconstruction from a predicted total. It then tests whether speech improves predictions of the complete response profile at a fixed, observed total. The two comparisons answer different questions.
 
+> **Project website:** [https://njnklab.github.io/NotAllQuestionsAreEqual/](https://njnklab.github.io/NotAllQuestionsAreEqual/)
+
+## Project website
+
+The Astro site in `src/` presents the research question, prediction routes, findings and a narrated project video. It uses scroll-driven CSS transforms, keyboard-operable route tabs and a native video player.
+
+```sh
+npm ci
+npm run dev
+```
+
+Run `npm run build` to create the production site in `dist/`. The workflow in `.github/workflows/deploy.yml` deploys it to GitHub Pages when `main` is updated. The supplied film and its poster are in `public/video/`; the manuscript is in `public/pdfs/`, with high-resolution result figures in `public/figures/`.
+
 ## Run without study data
 
 Use Python 3.11 in a fresh environment. From the repository root, run the following commands.
