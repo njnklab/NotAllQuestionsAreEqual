@@ -401,6 +401,7 @@ def build_cohort_cv_cache(
     device: torch.device,
     n_outer: int = 5,
     n_inner: int = 4,
+    outer_seed: int = 42,
 ) -> dict:
     """Construct nested splits and fit the questionnaire priors."""
     N, J = y_dev.shape
@@ -408,7 +409,7 @@ def build_cohort_cv_cache(
     mask_dev = (y_dev.sum(1) > 0) & (y_dev.sum(1) < s_max)
     phi_dev = make_total_basis(y_dev.sum(1), s_max)
     outer_splits = list(
-        StratifiedKFold(n_splits=n_outer, shuffle=True, random_state=42).split(
+        StratifiedKFold(n_splits=n_outer, shuffle=True, random_state=outer_seed).split(
             np.zeros(N), severity_strata(y_dev)
         )
     )

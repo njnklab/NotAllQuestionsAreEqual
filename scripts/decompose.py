@@ -13,7 +13,7 @@ CPU = torch.device("cpu")
 NBOOT, SEED = 2000, 123
 
 
-def total_probs(X, y, fold):
+def total_probs(X, y, fold, outer_seed=42):
     """Fit and calibrate a ridge model on the same splits as the profile models."""
     n, j = y.shape
     smax = 3 * j
@@ -21,7 +21,7 @@ def total_probs(X, y, fold):
     pa = np.full((n, smax + 1), np.nan)
     pb = np.full_like(pa, np.nan)
     logs = []
-    outer = StratifiedKFold(5, shuffle=True, random_state=42)
+    outer = StratifiedKFold(5, shuffle=True, random_state=outer_seed)
     for f, (tr, va) in enumerate(outer.split(np.zeros(n), d.severity_strata(y))):
         assert np.array_equal(np.flatnonzero(fold == f), va)
         assert np.array_equal(np.flatnonzero(fold != f), tr)

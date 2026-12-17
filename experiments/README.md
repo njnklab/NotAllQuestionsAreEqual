@@ -2,6 +2,8 @@
 
 The scripts compare two routes to questionnaire item scores, then ask whether speech adds item-level information at a known total. The project supplies training adapters for all ten methods in the benchmark. Each adapter works with locally prepared inputs. The study compared adaptations under shared participant folds. Performance on the original authors' tasks would answer a different question.
 
+See the [robustness analyses](robustness/README.md) for repeated refits, matched calibration, temporal attention, linkage checks, paired assignments and simulation controls.
+
 ## Setup
 
 Use a POSIX shell. Install the package at the repository root. The command below tests both questionnaire widths using temporary synthetic arrays. It exercises ridge training, nested calibration, paired scoring, descriptor neighbours, conditional correlations and sparse item recovery. It does not train the external architectures.
